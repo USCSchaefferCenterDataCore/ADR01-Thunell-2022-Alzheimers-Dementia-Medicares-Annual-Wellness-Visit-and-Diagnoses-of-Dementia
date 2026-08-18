@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_clean_adrdinc",
+  "source_file": "dementia/clean_ADRDinc2016.sas",
+  "source_blob_sha": "00ab10584a73bf5b26e98b3e039b00f853183f48",
+  "source_commit": "f8bc5ccd83b206344332092119a498b853ee159b",
+  "notes": "Scenario-resolution DATA step that, per verification pathway (dx-only, dx+rx, dx+symptoms, dx+rx+symptoms), picks the earliest qualifying incident/verification date and encodes which evidence type verified it (dx/drug/symptom/death), plus the checking PROC FREQ/PRINT/UNIVARIATE. Original reads exp.ADRDinc_scens_0216 from a restricted libname (the output of an upstream scenario builder over claims/drug/symptom data); bundle substitutes 5 rows of 100% fabricated bene_id/dates/scenario codes covering the dx-only, dx+rx, dx+symptom and death-verified branches, via libname exp pointed at ./input. DATA step logic unmodified; trailing proc printto (writes plain-text contents to an external file) dropped as orthogonal to the classification logic under test."
+}

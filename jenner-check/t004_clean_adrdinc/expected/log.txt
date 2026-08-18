@@ -1,0 +1,56 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library EXP assigned path=./input.
+NOTE: DATA exp.ADRDinc_scens_0216
+
+
+NOTE: Wrote exp.ADRDinc_scens_0216 (5 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Exploring AD Incidence Definition.
+NOTE: Option COMPRESS changed to YES.
+NOTE: Option LS changed to 150.
+NOTE: Option PS changed to 200.
+NOTE: Option ERRORS changed to 5.
+NOTE: Option ERRORCHECK changed to STRICT.
+NOTE: Option MERGENOBY changed to WARN.
+NOTE: Option VARLENCHK changed to ERROR.
+NOTE: Option DKRICOND changed to ERROR.
+NOTE: Option DKROCOND changed to ERROR.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: Library EXP assigned path=./input.
+NOTE: PROC CONTENTS data=exp.ADRDinc_scens_0216
+
+NOTE: PROC CONTENTS completed: 5 observations, 27 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA exp.ADRDinc_verified0216
+
+
+NOTE: Read 5 rows from exp.ADRDinc_scens_0216.
+NOTE: Wrote exp.ADRDinc_verified0216 (5 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset dx_scen_freq has 0 observations and 4 variables.
+NOTE: Output dataset dxrx_scen_freq has 2 observations and 4 variables.
+NOTE: Output dataset dxsymp_scen_freq has 2 observations and 4 variables.
+NOTE: Output dataset all_scen_freq has 2 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=dx_scen_freq
+
+NOTE: PROC PRINT data=dxrx_scen_freq
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC PRINT data=dxsymp_scen_freq
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC PRINT data=all_scen_freq
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC UNIVARIATE
+NOTE: OUTTABLE dataset written to check_univariate
+NOTE: PROC PRINT data=check_univariate
+
+NOTE: PROC PRINT completed: 12 observations printed, 16 variables
