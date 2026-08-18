@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T06:23:00Z",
+  "_captured_run_id": "r_0794e0a84de04310a268cbefa2ab2a3a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library ARF assigned path=./input.",
+    "NOTE: Wrote urbanrural (10 rows, 8 columns).",
+    "NOTE: Wrote out.UrbanRuralCont (10 rows, 16 columns).",
+    "NOTE: PROC CONTENTS completed: 10 observations, 16 variables",
+    "NOTE: PROC PRINT completed: 10 observations printed, 16 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

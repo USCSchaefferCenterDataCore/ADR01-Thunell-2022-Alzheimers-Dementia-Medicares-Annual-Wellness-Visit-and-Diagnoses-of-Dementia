@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_dementia_dx",
+  "source_file": "dementia/dementia_dx.sas",
+  "source_blob_sha": "a4f45880db265b1d4da8a700bad81d4332c83eb8",
+  "source_commit": "f8bc5ccd83b206344332092119a498b853ee159b",
+  "notes": "The %getdx macro that classifies inpatient claim diagnoses into CCW/other dementia dx categories and builds the dxtypes summary string, called once for ip 2010-2011 instead of all 5 claim types x 2002-2014. Original reads dx.ip_diag<year> from a restricted claim-extract libname; bundle substitutes 8 rows of fabricated bene_id/claim_id/dates carrying real public CMS CCW ICD-9 dementia-classification codes, via libname dx pointed at ./input. Classification/array/select logic unmodified; two PROC FREQ TABLE statements that referenced a site-local $demdx. format (not shipped in this repo) had that format option dropped, table vars unchanged."
+}

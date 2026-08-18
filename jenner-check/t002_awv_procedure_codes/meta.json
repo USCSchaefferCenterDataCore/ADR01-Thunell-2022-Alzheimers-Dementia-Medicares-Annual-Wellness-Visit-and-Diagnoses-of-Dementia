@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_awv_procedure_codes",
+  "source_file": "analysis/awv_procedure_codes.sas",
+  "source_blob_sha": "a44bb3e87be4869fde16450d00ec9b5d977a5bcc",
+  "source_commit": "f8bc5ccd83b206344332092119a498b853ee159b",
+  "notes": "The %procedure macro that flags preventive-care HCPCS codes (annual wellness visit, mammography, colonoscopy, flu shot, etc.) per claim, called for car+op claim types 2013-2014 instead of all 5 types x 2002-2016; then merges the two claim types and summarizes counts by year/month via PROC MEANS. Original reads extracts.&ctyp._hcpcs&year from a restricted CVP libname; bundle substitutes 10 rows of fabricated bene_id/claim_id/dates carrying real public CMS HCPCS codes, via libname extracts pointed at ./input. %procedure macro body unmodified. The final PROC MEANS OUTPUT statement's sum(awv--anypreventive)= (double-dash positional name-range list) hit a genuine Jenner parser bug -- filed as a regression test (see run notes) -- so this bundle uses the equivalent explicit variable list in the OUTPUT statement to stay green while exercising the same summarization; also dropped the ods excel wrapper and the exp.ffs_samp_0414 sample-merge step, which depend on files not in this repo and are orthogonal to the HCPCS-matching logic under test."
+}

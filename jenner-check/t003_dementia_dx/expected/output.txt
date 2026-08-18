@@ -1,0 +1,56 @@
+                                                                  The FREQ Procedure
+
+                                                  Cumulative    Cumulative
+# of CCW dementia dx    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+0                               2     33.33            2        33.33
+2                               3     50.00            5        83.33
+3                               1     16.67            6       100.00
+
+                                                    Cumulative    Cumulative
+# of other dementia dx    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+0                                 4     66.67            4        66.67
+2                                 1     16.67            5        83.33
+3                                 1     16.67            6       100.00
+
+                                                    Cumulative    Cumulative
+Total # of dementia dx    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+2                                 4     66.67            4        66.67
+3                                 2     33.33            6       100.00
+
+                                                     Cumulative    Cumulative
+# of unique dementia dx    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------
+1                                  4     66.67            4        66.67
+2                                  2     33.33            6       100.00
+
+Total # of dementia dx    # of CCW dementia dx    # of other dementia dx    Frequency    Percent    Cumulative    Cumulative
+                                                                                                     Frequency       Percent
+----------------------------------------------------------------------------------------------------------------------------
+2                         0                       2                                 1     16.67             1        16.67
+2                         2                       0                                 3     50.00             4        66.67
+3                         0                       3                                 1     16.67             5        83.33
+3                         3                       0                                 1     16.67             6       100.00
+
+Total Frequency = 6
+
+
+                                                                     Cumulative    Cumulative
+String summarizing types of dementia dx    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------------------------
+         d                                         1     16.67            1        16.67
+        m                                          1     16.67            2        33.33
+  V                                                2     33.33            4        66.67
+ F                                                 1     16.67            5        83.33
+AF                                                 1     16.67            6       100.00
+
+  Obs  demdx1  demdx2  demdx3  demdx4  demdx5  demdx6  demdx7  demdx8  demdx9     dxtypes  n_ccwdem  n_othdem  n_demdx  dx_max    bene_id    claim_id  year  found  demdx_dt
+-----  ------  ------  ------  ------  ------  ------  ------  ------  ------  ----------  --------  --------  -------  ------  ---------  ----------  ----  -----  --------
+    1  33111                                                                    F                 2         0        2       1  S00000001  IPCLM00001  2010      1     18333
+    2  29040                                                                     V                2         0        2       1  S00000002  IPCLM00002  2010      1     18418
+    3  33183                                                                           m          0         2        2       1  S00000004  IPCLM00004  2010      1     18584
+    4  33111   3310                                                            AF                 3         0        3       2  S00000001  IPCLM00005  2011      2     18666
+    5  29040                                                                     V                2         0        2       1  S00000002  IPCLM00006  2011      1     18761
+    6  3319    33189                                                                    d         0         3        3       2  S00000006  IPCLM00008  2011      2     18909

@@ -1,0 +1,147 @@
+Exploring AD Incidence Definition
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: exp.ADRDinc_scens_0216
+Observations:  5
+Variables:     27
+
+Variables (in alphabetical order):
+
+  #  Variable                 Type    Len  Format  Label
+---  -----------------------  ----  -----  ------  -----
+  1  bene_id                  Char     10          
+  2  death_all_type           Char      3          
+  3  death_date                Num      8  DATE9.  
+  4  death_dxrx_type          Char      3          
+  5  death_dxsymp_type        Char      3          
+  6  death_dx_type            Char      3          
+  7  dropall                   Num      8          
+  8  dropdx                    Num      8          
+  9  dropdxrx                  Num      8          
+ 10  dropdxsymp                Num      8          
+ 11  final_all_inc             Num      8          
+ 12  final_all_scen           Char      3          
+ 13  final_all_verifytime      Num      8          
+ 14  final_dxrx_inc            Num      8          
+ 15  final_dxrx_scen          Char      3          
+ 16  final_dxrx_verifytime     Num      8          
+ 17  final_dxsymp_inc          Num      8          
+ 18  final_dxsymp_scen        Char      3          
+ 19  final_dxsymp_verifytime   Num      8          
+ 20  final_dx_inc              Num      8          
+ 21  final_dx_scen            Char      3          
+ 22  final_dx_verifytime       Num      8          
+ 23  scen_dxrx_dxdt            Num      8  DATE9.  
+ 24  scen_dxrx_rxdt            Num      8  DATE9.  
+ 25  scen_dxsymp_dxdt          Num      8  DATE9.  
+ 26  scen_dxsymp_sympdt        Num      8  DATE9.  
+ 27  scen_dx_dx2dt             Num      8  DATE9.  
+
+-------------------------------------------------------------------------------
+
+Exploring AD Incidence Definition
+
+                                                                  The FREQ Procedure
+
+                                           Cumulative    Cumulative
+final_dx_scen    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+.                        1     20.00            1        20.00
+1                        1     20.00            2        40.00
+2                        2     40.00            4        80.00
+4                        1     20.00            5       100.00
+
+                                             Cumulative    Cumulative
+final_dxrx_scen    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+1                          1     20.00            1        20.00
+12                         1     20.00            2        40.00
+2                          1     20.00            3        60.00
+4                          2     40.00            5       100.00
+
+                                               Cumulative    Cumulative
+final_dxsymp_scen    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+ 23                          1     20.00            1        20.00
+1                            1     20.00            2        40.00
+3                            2     40.00            4        80.00
+4                            1     20.00            5       100.00
+
+                                            Cumulative    Cumulative
+final_all_scen    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+1                         2     40.00            2        40.00
+2                         1     20.00            3        60.00
+3                         1     20.00            4        80.00
+4                         1     20.00            5       100.00
+
+                                           Cumulative    Cumulative
+death_dx_type    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+x r                      1    100.00            1       100.00
+
+                                             Cumulative    Cumulative
+death_dxrx_type    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+x                          1     50.00            1        50.00
+x r                        1     50.00            2       100.00
+
+                                               Cumulative    Cumulative
+death_dxsymp_type    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+s                            1     50.00            1        50.00
+xsr                          1     50.00            2       100.00
+
+                                            Cumulative    Cumulative
+death_all_type    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+xsr                       1    100.00            1       100.00
+Exploring AD Incidence Definition
+
+
+No observations in dataset.
+
+Exploring AD Incidence Definition
+
+
+  Obs  dxrx_scen_inctype  dxrx_scen_vtype  COUNT   PERCENT
+-----  -----------------  ---------------  -----  --------
+    1                  1                1      1   50.0000
+    2                  1               12      1   50.0000
+
+Exploring AD Incidence Definition
+
+
+  Obs  dxsymp_scen_inctype  dxsymp_scen_vtype  COUNT   PERCENT
+-----  -------------------  -----------------  -----  --------
+    1                    1    3                    2   66.6667
+    2                    1  1 3                    1   33.3333
+
+Exploring AD Incidence Definition
+
+
+  Obs  all_scen_inctype  all_scen_vtype  COUNT   PERCENT
+-----  ----------------  --------------  -----  --------
+    1                 1               1      1   50.0000
+    2                 1              12      1   50.0000
+
+Exploring AD Incidence Definition
+
+
+  Obs                                                           _VAR_  _NOBS_  _NMISS_            _MEAN_           _STD_  _MIN_  _MAX_  _RANGE_  _MEDIAN_     _Q1_     _Q3_             _VARI_           _CV_         _SKEW_         _KURT_  _SUM_
+-----  --------------------------------------------------------------  ------  -------  ----------------  --------------  -----  -----  -------  --------  -------  -------  -----------------  -------------  -------------  -------------  -----
+    1  ADRD incident date for scenario using only dx                        4        1                 1               0      1      1        0         1        1        1                  0              0              .              .      4
+    2  Date of verification for scenario using only dx                      3        2  19754.6666666667  596.2669983601  19067  20128     1061     20069    19067    20128  355534.3333333334   3.0183602104   -1.712992154              .  59264
+    3  Verification time for scenario using only dx                         4        1             63.75   25.6173769149     30     90       60      67.5       45     82.5             656.25  40.1841206508  -0.7528371991   0.3428571429    255
+    4  ADRD incident date for scenario using dx and drugs                   5        0                 1               0      1      1        0         1        1        1                  0              0              .              .      5
+    5  Date of verification for scenario using dx and drugs                 5        0             19565  640.4131478975  18830  20340     1510     19514    19072    20069             410129   3.2732591255   0.1213380805  -2.2317895206  97825
+    6  Verification time for scenario using dx and drugs                    5        0                60   23.7170824513     30     90       60        60       45       75              562.5  39.5284707521              0           -1.2    300
+    7  ADRD incident date for scenario using dx and symptoms                5        0                 1               0      1      1        0         1        1        1                  0              0              .              .      5
+    8  Date of verification for scenario using dx and symptoms              4        1             19690  662.5179242858  18838  20336     1498     19793  19177.5  20202.5             438930   3.3647431401  -0.6868933702  -0.9975007793  78760
+    9  Verification time for scenario using dx and symptoms                 5        0                60   23.7170824513     30     90       60        60       45       75              562.5  39.5284707521              0           -1.2    300
+   10  ADRD incident date for scenario using dx, drugs and symptoms         5        0                 1               0      1      1        0         1        1        1                  0              0              .              .      5
+   11  Date of verification for scenario using dx, drugs and symptoms       4        1             19370  545.5107698295  18830  20069     1239   19290.5  18948.5  19791.5             297582   2.8162662356   0.6539429967  -0.9797133277  77480
+   12  Verification time for scenario using dx, drugs and symptoms          5        0                60   23.7170824513     30     90       60        60       45       75              562.5  39.5284707521              0           -1.2    300

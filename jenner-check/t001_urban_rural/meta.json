@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_urban_rural",
+  "source_file": "contextualdata/AHRF/urban_rural_measures.sas",
+  "source_blob_sha": "34f1193d01f8c9e6dd3f9c2cf39172f5b20b7fa7",
+  "source_commit": "f8bc5ccd83b206344332092119a498b853ee159b",
+  "notes": "Merges 2012 and 2015 Area Health Resource File extracts (FIPS state/county + USDA Rural-Urban Continuum Code) and fills a per-year 2008-2015 array. Original reads arf.ahrf2012/ahrf2015 from a restricted AHRF libname; bundle substitutes 10 rows of 100% fabricated FIPS/RUCC values (not drawn from any real AHRF release) via libname arf/out pointed at ./input. DATA/PROC logic unmodified."
+}
